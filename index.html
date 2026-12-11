@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CELL SIGNAL — a collect call from the free world</title>
+<meta name="description" content="Cell Signal: Patrick talks to his brother Chris behind the wall, and plays killer music. A collect call from the free world.">
+<style>
+  :root{--bg:#0a0a0c;--fg:#f2f0ea;--accent:#ff3b30;--muted:#9a978f;--card:#141418;--line:#26262e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;line-height:1.6}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+  .bars{display:flex;gap:6px;align-items:flex-end;height:64px;margin-bottom:24px}
+  .bars span{display:block;width:18px;background:var(--fg)}
+  .bars span:nth-child(1){height:16px}.bars span:nth-child(2){height:28px}
+  .bars span:nth-child(3){height:42px}.bars span:nth-child(4){height:58px;background:var(--accent)}
+  h1{font-size:clamp(44px,10vw,84px);letter-spacing:.02em;margin:0;line-height:1;text-transform:uppercase}
+  h1 .sig{color:var(--accent)}
+  .tag{color:var(--muted);font-size:18px;margin:12px 0 36px}
+  .tag b{color:var(--fg)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin:24px 0}
+  .card h2{margin:0 0 6px;font-size:22px;text-transform:uppercase;letter-spacing:.04em}
+  .card p{color:var(--muted);margin:6px 0 16px}
+  audio{width:100%}
+  .track{color:var(--accent);font-weight:bold}
+  footer{color:var(--muted);font-size:14px;margin-top:48px;border-top:1px solid var(--line);padding-top:20px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h1>Cell <span class="sig">Signal</span></h1>
+  <p class="tag">A <b>collect call from the free world</b>. Patrick talks to his brother Chris behind the wall — and plays killer music. Press 1 to accept the charges.</p>
+
+  <section class="card">
+    <h2>Episode 1 — Doom Boy</h2>
+    <p>Recorded December 10, 2026 — Chris's birthday. The setlist: The Dirty Nil, The Chats, Nonpoint, Atlus, Ella Langley, Sara Beth, Vic Chesnutt, Hobo Johnson, Alpoko Don. Full episode coming to Mixcloud. First, the sound every brother knows:</p>
+    <audio controls preload="metadata" src="episodes/cell-signal-intro.mp3"></audio>
+    <p><em>"You have a collect call from... Patrick."</em></p>
+  </section>
+
+  <section class="card">
+    <h2>What is this?</h2>
+    <p>Chris is inside. Patrick is outside. This show is the line between them — stories, family news, dedications, and loud guitars, stitched together one episode at a time. If you're listening from a cell, a bunk, a bus, or a kitchen table: you're family now. Keep your head up.</p>
+  </section>
+
+  <footer>
+    Cell Signal · hosted by Patrick Padgett · <a href="https://patpadgett.com">patpadgett.com</a>
+  </footer>
+</main>
+</body>
+</html>
